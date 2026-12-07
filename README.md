@@ -1,0 +1,2 @@
+# -Week-4---AI-Project-Implementation-Roadmap-and-Ethical-Considerations
+This repository presents Week 4 of the AgriSmart AI project, covering the implementation roadmap and ethical considerations. It includes project timelines, milestones, deliverables, progress KPIs, data privacy, fairness, transparency, responsible AI practices, risk assessment, and contingency plans for crop disease detection apps.
